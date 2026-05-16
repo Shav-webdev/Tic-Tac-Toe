@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>X & O</title>
+    <title>Tic-Tac-Toe</title>
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" >
     <link rel="stylesheet" href="style.css">
 </head>
@@ -22,7 +22,8 @@
                 <div class="player"></div>
             </div>
             <div class="buttons-block">
-                <button class="btn btn-primary" id="begin-game">Begin</button>
+                <button class="btn btn-primary" id="two-players">2 Players</button>
+                <button class="btn btn-primary" id="vs-comp" data-toggle="modal" data-target="#exampleModalCenter">VS computer</button>
                 <button class="btn btn-primary" id="try-again">Try again</button>
             </div>
             <div class="square-block">
@@ -46,6 +47,33 @@
     </section>
 </main>
 <footer>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModalCenter" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLongTitle">Choose character</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <p>Play with X or O</p>
+                    <input id="check-char-x" type="radio" name="char">
+                    <label for="check-char-x">Play with X</label>
+                    <input id="check-char-o" type="radio" name="char">
+                    <label for="check-char-o">Play with O</label>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                    <button type="button" id="begin-game" class="btn btn-primary" data-dismiss="modal">Play</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
 
 </footer>
 <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>

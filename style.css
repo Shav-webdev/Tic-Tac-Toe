@@ -52,3 +52,9 @@ body{
 .win {
     background-color: #D2B48C;
 }
+
+
+.btn-primary:focus {
+    box-shadow: none;
+    outline: none;
+}
